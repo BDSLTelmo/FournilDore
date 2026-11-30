@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Le Fournil Doré</title>
+  <link rel="stylesheet" href="./assets/css/contact.css">
+</head>
+
+<header>
+  <section class="contact-header">
+      <h2>Contactez-nous !</h2>
+      <p>Si vous avez des questions au sujet de notre boulangerie artisanale, nos informations sont disponibles ci-dessous.</p>
+    </section>
+</header>
+
+<body>
+
+  <main>
+  
+    <section class="informations">
+      <div class="coordonnees">
+
+        <h2>Nos coordonnées</h2>
+
+        <p><strong>Adresse :</strong> 12 rue des Érables</p>
+        <p><strong>Téléphone :</strong> 02 36 00 00 00</p>
+        <p><strong>Email :</strong> lefournildore@gmail.com</p>
+        
+      </div>
+
+      <form action="#" method="post" class="contact-form">
+        <h2>N'hésitez pas à nous laisser un message !</h2>
+
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" name="prenom" required>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telephone">Téléphone :</label>
+        <input type="tel" id="telephone" name="telephone">
+
+        <label for="message">Laissez un message :</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit" class="btn-submit">Envoyer le message</button>
+      </form>
+    </section>
+
+    <section class="carte-section">
+      <h3>Voici l'emplacement de notre boulangerie :</h3>
+      <div class="plan">
+        <iframe
+          src="https://www.google.com/maps?q=Chartres,France&output=embed" width="100%" height="350"
+          title="Plan d'accès Le Fournil Doré">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
