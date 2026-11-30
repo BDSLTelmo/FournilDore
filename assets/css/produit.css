@@ -1,14 +1,13 @@
 
     :root {
       --bg-cream: #FAF6F0;
-      --card-bg: #FFFFFF;
       --gold: #C88A36;
       --gold-dark: #A66E24;
       --brown: #3B2818;
       --text-muted: #6E5D4F;
       --border-light: #E8DFD3;
       --radius: 12px;
-      --shadow: 0 4px 15px rgba(59, 40, 24, 0.06);
+
     }
 
     body {
@@ -17,8 +16,6 @@
       line-height: 1.5;
       padding: 2rem 1rem;
     }
-
- 
 
     .page-header {
       text-align: center;
@@ -67,7 +64,6 @@
       background: var(--card-bg);
       border-radius: var(--radius);
       overflow: hidden;
-      box-shadow: var(--shadow);
       border: 1px solid var(--border-light);
       display: flex;
       flex-direction: column;

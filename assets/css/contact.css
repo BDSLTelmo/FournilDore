@@ -1,0 +1,148 @@
+    :root {
+      --bg-cream: #FAF6F0;
+      --gold: #C88A36;
+      --gold-dark: #A66E24;
+      --brown: #3B2818;
+      --text-muted: #6E5D4F;
+      --border-light: #E8DFD3;
+      --radius: 12px;
+  
+    }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--brown);
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+main {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.contact-header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+}
+
+.contact-header h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--brown);
+}
+
+.contact-header p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.informations {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.coordonnees,
+.contact-form {
+  border: 1px solid var(--border-light);
+  background-color: #E8DFD3;
+  border-radius: 12px;
+  padding: 2.5rem;
+}
+
+.coordonnees h2,
+.contact-form h2 {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  margin-bottom: 1.5rem;
+  color: var(--brown);
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 0.75rem;
+}
+
+.coordonnees p {
+  margin-bottom: 1.1rem;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.coordonnees strong {
+  color: var(--brown);
+}
+
+
+.contact-form label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: var(--brown);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  color: var(--brown);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background-color: var(--card-bg);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: var(--gold);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+
+}
+
+.btn-submit:hover {
+  background-color: var(--gold-dark);
+}
+
+
+.carte-section {
+  margin-bottom: 4rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 2rem;
+  background-color: #E8DFD3;
+}
+
+.carte-section h3 {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+  text-align: left;
+  color: var(--brown);
+  
+}
+
