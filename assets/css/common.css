@@ -157,13 +157,13 @@ body {
 }
 
 .logo-entreprise{
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+    padding: 1rem;
+    padding-left: 45%;
+    padding-right: 45%;
     display: block;
     margin: auto;
     height: 6rem;
     background-color: var(--brown);
-    border-radius: var(--radius);
     box-shadow: 50px 50px 113px var(--brown) inset,-50px -50px 110px var(--text-muted) inset;
     background-size: contain;
     background-repeat: no-repeat;
