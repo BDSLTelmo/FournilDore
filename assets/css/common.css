@@ -1,11 +1,13 @@
-:root{
-    --placeholder-color : rgb(255,0,255);
-    --primary-light:rgb(252, 241, 162);
-    --primary : rgb(250, 233, 120);
-    --primary-dark: rgb(191, 174, 63);
-    --secondary-light: rgb(23, 45, 191);
-    --secondary: rgb(5, 22, 135);
-    --secondary-dark: rgb(2, 13, 82);
+:root {
+    --bg-cream: #FAF6F0;
+    --card-bg: #FFFFFF;
+    --gold: #C88A36;
+    --gold-dark: #A66E24;
+    --brown: #3B2818;
+    --text-muted: #6E5D4F;
+    --border-light: #E8DFD3;
+    --radius: 12px;
+    --shadow: 0 4px 15px rgba(59, 40, 24, 0.06);
 }
 
 * {
@@ -24,3 +26,12 @@
     text-align: center;
 }
 
+body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-cream);
+      line-height: 1.5;
+    }
+
+.footer{
+    
+}
